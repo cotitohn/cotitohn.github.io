@@ -1,0 +1,26 @@
+{
+  "proyectos": [
+    {
+      "id": "don-lito",
+      "nombre": "Barbería Don Lito",
+      "rubro": "Barbería",
+      "ciudad": "Colonia Kennedy, Tegucigalpa",
+      "tipo": "demo",
+      "url": "https://cotitohn.github.io/demos-locales/barberia/",
+      "descripcion": "Barbería ficticia de Lito Cárcamo, media cuadra abajo del mercado. La lista va en lempiras —el corte clásico a L 150— y el turno se armaría por WhatsApp. Al bajar, las fotos se corren de lado.",
+      "imagen": "img/don-lito-escritorio.webp",
+      "anio": 2026
+    },
+    {
+      "id": "taller-pavon",
+      "nombre": "Taller Pavón",
+      "rubro": "Taller de enderezado y pintura",
+      "ciudad": "Colonia Satélite, San Pedro Sula",
+      "tipo": "demo",
+      "url": "https://cotitohn.github.io/demos-locales/taller/",
+      "descripcion": "Taller ficticio de Marvin Pavón, entrada de la colonia, frente a la pulpería La Esquina. La orden va «desde» —un panel desde L 1,800— y la cotización sale por WhatsApp. La cinta de enmascarar parte dos fotos.",
+      "imagen": "img/taller-pavon-escritorio.webp",
+      "anio": 2026
+    }
+  ]
+}

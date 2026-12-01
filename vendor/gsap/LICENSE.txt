@@ -1,0 +1,48 @@
+GSAP 3.15.0
+Copyright 2026, GreenSock. All rights reserved.
+https://gsap.com/standard-license
+
+These files (gsap.min.js, ScrollTrigger.min.js, SplitText.min.js, CustomEase.min.js)
+are the official builds from the npm package gsap@3.15.0. They are vendored
+here so the site does not call a CDN. Each minified file repeats the copyright
+line in its header.
+
+Standard "No Charge" GSAP License
+Effective date: April 30, 2025. Last modified: May 30, 2025.
+Source: https://gsap.com/standard-license/
+
+I. DEFINITIONS
+
+“GSAP License” means the terms and conditions of this GSAP Software License Agreement.
+"GSAP Products" means any Software made available at gsap.com or any successor sites, including but not limited to the GSAP animation library and related plugins, tools, or extensions.
+"Permitted Uses" means the implementation and/or use of GSAP Products on any website, web application, or digital interface by any person or entity (which may include, for clarity, those of companies that compete with Webflow in other areas of business).
+"Prohibited Uses" means any implementation and/or use of GSAP Products in tools that allow users to build visual animations without code that encourages, induces, or materially assists in creating a solution that competes with Webflow’s visual animation building capabilities.
+"Competitive Products" means any software, tool, or service that enables users to create, edit, or manage animations through a visual interface or builder similar to Webflow.
+
+II. GRANT OF LICENSE
+
+Subject to the terms and conditions of this GSAP License, Webflow grants you a non-exclusive, worldwide license to use, reproduce, display, and implement GSAP Products solely for Permitted Uses.
+
+III. RESTRICTIONS
+
+You may not:
+
+a. Use any GSAP Products for any Prohibited Uses without prior written consent;
+b. Reverse engineer any GSAP Products for the purpose of creating Competitive Products;
+c. Remove or alter any proprietary notices or branding from GSAP Products.
+
+IV. OWNERSHIP AND INTELLECTUAL PROPERTY
+
+All intellectual property rights in GSAP Products, including but not limited to copyright, patents, trademarks, and trade secrets, remain the exclusive property of Webflow. This GSAP License does not transfer any ownership rights in GSAP Products to you.
+
+V. TERMINATION
+
+Webflow may terminate this GSAP License and revoke your access in its discretion if you fail to comply with any of these terms and conditions. Upon termination, you must cease all use of GSAP Products and destroy all copies in your possession.
+
+VI. MISCELLANEOUS PROVISIONS
+
+a. General: This GSAP License is incorporated into and subject to Webflow’s Terms of Service. In the event of any conflict or inconsistency between this GSAP License and the Terms of Service, the terms of this GSAP License shall govern in relation to your use of any GSAP Products.
+b. Amendments: Webflow reserves the right to update or modify this GSAP License at any time by posting the revised terms on https://gsap.com/standard-license/, provided that any such updates or modifications shall not result in any material degradation to the security, integrity, or functionality of any GSAP Products. Continued use of GSAP Products released after the revision constitutes acceptance of the revised license. Previous versions may continue to be used under the terms that applied before that revision.
+c. No Waiver: Failure of Webflow to enforce any provision of this GSAP License shall not constitute a waiver of future enforcement of that or any other provision.
+
+Commercial use on this portfolio is a Permitted Use. This site is not a visual animation builder.
