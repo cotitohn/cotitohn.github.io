@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es-HN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CotitoHN — páginas para negocios de Honduras</title>
+  <meta name="description" content="Mauricio Díaz, en Honduras, arma páginas de negocio con WhatsApp, reservas, APIs y Flutter. Hoy hay dos demos en la mesa; todavía no hay sitios de clientes.">
+  <link rel="canonical" href="https://cotitohn.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_HN">
+  <meta property="og:url" content="https://cotitohn.github.io/">
+  <meta property="og:title" content="CotitoHN — páginas para negocios de Honduras">
+  <meta property="og:description" content="Mauricio Díaz arma la página del local y la manda por WhatsApp. Dos demos en la mesa; todavía no hay sitios de clientes.">
+  <meta property="og:image" content="https://cotitohn.github.io/img/og.png">
+  <meta property="og:image:alt" content="CotitoHN, estudio de Mauricio Díaz en Honduras. La página del local, lista para WhatsApp.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="theme-color" content="#f3f0e5">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/Besley-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script>
+    (function () {
+      try {
+        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var red = navigator.connection;
+        var save = red && red.saveData;
+        var poca = navigator.deviceMemory && navigator.deviceMemory <= 2;
+        if (!reduce && !save && !poca) document.documentElement.classList.add("js-motion");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#mesa">Saltar al trabajo</a>
+  <div class="recortes" aria-hidden="true">
+    <span class="recorte recorte-a"></span>
+    <span class="recorte recorte-b"></span>
+    <span class="recorte recorte-c"></span>
+    <span class="recorte recorte-d"></span>
+  </div>
+  <header class="membrete">
+    <p class="membrete-nombre">
+      <span class="mn-corto">CotitoHN</span>
+      <span class="mn-largo">Autonomous Digital Studio</span>
+    </p>
+    <nav aria-label="Secciones">
+      <a href="#mesa">La mesa</a>
+      <a href="#contacto">Contacto</a>
+      <a class="nav-wa" data-wa href="https://wa.me/50433957261?text=Hola%2C%20Mauricio.%20Vi%20el%20portafolio%20de%20CotitoHN%20y%20quiero%20una%20p%C3%A1gina%20para%20mi%20negocio.">WhatsApp<span class="sr"> (se abre en otra pestaña)</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="titulo">
+      <div class="hero-grid">
+        <div class="hero-copia">
+          <h1 id="titulo" aria-label="CotitoHN arma la página del local y la manda por WhatsApp.">
+            <span class="placa">
+              <span class="placa-tinta">CotitoHN</span>
+              <span class="rodillo" aria-hidden="true"></span>
+            </span>
+            <span class="h1-baja">arma la página del local y la manda por WhatsApp.</span>
+          </h1>
+          <p class="hero-cta">
+            <a class="wa-boton" data-wa href="https://wa.me/50433957261?text=Hola%2C%20Mauricio.%20Vi%20el%20portafolio%20de%20CotitoHN%20y%20quiero%20una%20p%C3%A1gina%20para%20mi%20negocio.">Escribile a Mauricio</a>
+            <span class="tel" data-wa-numero>+504 3395-7261</span>
+          </p>
+        </div>
+        <aside class="hero-margen">
+          <svg class="registro" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+            <circle cx="16" cy="16" r="5.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M16 2.2v6.2M16 23.6V29.8M2.2 16h6.2M23.6 16H29.8" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <circle cx="16" cy="16" r="1.5" fill="#225693"/>
+          </svg>
+          <p class="hero-hoy">Hoy sobre la mesa, dos pruebas.</p>
+          <p class="hero-lugar">Kennedy</p>
+          <p class="hero-detalle">Don Lito corta en la silla de la ventana. Colonia Kennedy, Tegucigalpa.</p>
+          <p class="hero-lugar">Satélite</p>
+          <p class="hero-detalle">Marvin Pavón endereza en la Satélite. Colonia Satélite, San Pedro Sula.</p>
+          <p class="hero-honesto">Las dos fichas son demos de un negocio ficticio. Un sitio de cliente real todavía no está en el aire.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="mesa" id="mesa" tabindex="-1" aria-labelledby="mesa-titulo">
+      <h2 id="mesa-titulo">Las pruebas, sobre la mesa</h2>
+      <p class="mesa-nota">Se abren en otra pestaña. El local, los precios y la dirección de cada ficha son inventados.</p>
+      <div id="proyectos-demo">
+        <article class="prueba prueba-placa" id="proyecto-don-lito" data-tipo="demo">
+          <div class="prueba-foto">
+            <picture>
+              <source media="(max-width: 800px)" type="image/avif" srcset="img/don-lito-movil-390.avif 390w, img/don-lito-movil.avif 780w" sizes="100vw">
+              <source media="(max-width: 800px)" type="image/webp" srcset="img/don-lito-movil-390.webp 390w, img/don-lito-movil.webp 780w" sizes="100vw">
+              <source type="image/avif" srcset="img/don-lito-escritorio-720.avif 720w, img/don-lito-escritorio.avif 1200w" sizes="(min-width: 1100px) 58vw, 80vw">
+              <img src="img/don-lito-escritorio.webp" srcset="img/don-lito-escritorio-720.webp 720w, img/don-lito-escritorio.webp 1200w" sizes="(min-width: 1100px) 58vw, 80vw" alt="Captura de la demo Barbería Don Lito, barbería en Colonia Kennedy, Tegucigalpa. Negocio ficticio." width="1200" height="750" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="prueba-texto">
+            <p class="sello">DEMO</p>
+            <h3><a href="https://cotitohn.github.io/demos-locales/barberia/" target="_blank" rel="noopener noreferrer">Barbería Don Lito</a></h3>
+            <p class="prueba-meta">Barbería · Colonia Kennedy, Tegucigalpa · 2026</p>
+            <p class="prueba-desc">Barbería ficticia de Lito Cárcamo, media cuadra abajo del mercado. La lista va en lempiras —el corte clásico a L 150— y el turno se armaría por WhatsApp. Al bajar, las fotos se corren de lado.</p>
+            <a class="abrir" href="https://cotitohn.github.io/demos-locales/barberia/" target="_blank" rel="noopener noreferrer">Abrir la demo<span class="sr"> (se abre en otra pestaña)</span></a>
+          </div>
+        </article>
+        <article class="prueba prueba-tira" id="proyecto-taller-pavon" data-tipo="demo">
+          <div class="prueba-foto">
+            <picture>
+              <source media="(max-width: 800px)" type="image/avif" srcset="img/taller-pavon-movil-390.avif 390w, img/taller-pavon-movil.avif 780w" sizes="100vw">
+              <source media="(max-width: 800px)" type="image/webp" srcset="img/taller-pavon-movil-390.webp 390w, img/taller-pavon-movil.webp 780w" sizes="100vw">
+              <source type="image/avif" srcset="img/taller-pavon-escritorio-720.avif 720w, img/taller-pavon-escritorio.avif 1200w" sizes="(min-width: 1100px) 58vw, 80vw">
+              <img src="img/taller-pavon-escritorio.webp" srcset="img/taller-pavon-escritorio-720.webp 720w, img/taller-pavon-escritorio.webp 1200w" sizes="(min-width: 1100px) 58vw, 80vw" alt="Captura de la demo Taller Pavón, taller de enderezado y pintura en Colonia Satélite, San Pedro Sula. Negocio ficticio." width="1200" height="750" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="prueba-texto">
+            <p class="sello">DEMO</p>
+            <h3><a href="https://cotitohn.github.io/demos-locales/taller/" target="_blank" rel="noopener noreferrer">Taller Pavón</a></h3>
+            <p class="prueba-meta">Taller de enderezado y pintura · Colonia Satélite, San Pedro Sula · 2026</p>
+            <p class="prueba-desc">Taller ficticio de Marvin Pavón, entrada de la colonia, frente a la pulpería La Esquina. La orden va «desde» —un panel desde L 1,800— y la cotización sale por WhatsApp. La cinta de enmascarar parte dos fotos.</p>
+            <a class="abrir" href="https://cotitohn.github.io/demos-locales/taller/" target="_blank" rel="noopener noreferrer">Abrir la demo<span class="sr"> (se abre en otra pestaña)</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="tirada" id="tirada" aria-labelledby="tirada-titulo">
+      <h2 id="tirada-titulo">La tirada</h2>
+      <div id="proyectos-produccion" class="hoja-vacia">
+        <p>Todavía no hay un sitio de cliente en el aire. Cuando CotitoHN publique el primero, va a quedar en esta hoja con el nombre del negocio y el enlace a su página.</p>
+        <div class="hoja-linea" aria-hidden="true"></div>
+        <div class="hoja-linea" aria-hidden="true"></div>
+        <div class="hoja-linea" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="orden" id="orden" aria-labelledby="orden-titulo">
+      <div class="orden-grid">
+        <div>
+          <h2 id="orden-titulo">Lo que entra en la orden</h2>
+          <p class="orden-grande">La página del local, con el precio en lempiras y el WhatsApp del dueño.</p>
+          <ul class="orden-lista">
+            <li>Landing page</li>
+            <li>Sitio comercial</li>
+            <li>Catálogo digital</li>
+            <li>Formulario que abre WhatsApp</li>
+            <li>Reserva simple</li>
+            <li>API REST e integraciones</li>
+            <li>App en Flutter</li>
+            <li>Documentación técnica</li>
+          </ul>
+        </div>
+        <div class="orden-quien">
+          <p class="orden-nombre">Mauricio Díaz</p>
+          <p>Desarrollador y fundador de CotitoHN, en Honduras. Arma la página, la integración y la documentación. El pedido entra por su WhatsApp.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cierre" id="contacto" tabindex="-1">
+      <h2>Para pedir la página</h2>
+      <p class="cierre-nota">Si ya tenés el nombre del negocio y la colonia, escribilé. Con eso arranca.</p>
+      <p class="hero-cta">
+        <a class="wa-boton" data-wa href="https://wa.me/50433957261?text=Hola%2C%20Mauricio.%20Vi%20el%20portafolio%20de%20CotitoHN%20y%20quiero%20una%20p%C3%A1gina%20para%20mi%20negocio.">Escribile a Mauricio</a>
+        <span class="tel" data-wa-numero>+504 3395-7261</span>
+      </p>
+    </section>
+  </main>
+  <footer class="pie">
+    <p>CotitoHN Autonomous Digital Studio. Mauricio Díaz, Honduras.</p>
+    <p class="fino">Don Lito y el taller Pavón son demos: el negocio, los precios y la dirección son ficticios. El WhatsApp es el de CotitoHN, +504 3395-7261.</p>
+    <p class="fino">© 2026 CotitoHN</p>
+  </footer>
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
