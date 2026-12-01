@@ -1,0 +1,72 @@
+# robots.txt de https://cotitohn.github.io/
+# Este archivo va en la raíz del host (repo cotitohn/cotitohn.github.io).
+# Los buscadores no leen https://cotitohn.github.io/mauricio-diaz/robots.txt.
+#
+# Las reglas están acotadas a /mauricio-diaz/ para no imponer
+# una política nueva al resto del host. Si el entrenamiento debe
+# bloquearse en todo cotitohn.github.io, cambia cada Disallow a /.
+#
+# Búsqueda y asistentes que citan: permitidos en esta web.
+# Entrenamiento: bloqueado en esta web.
+
+User-agent: Googlebot
+Allow: /mauricio-diaz/
+
+User-agent: Bingbot
+Allow: /mauricio-diaz/
+
+User-agent: OAI-SearchBot
+Allow: /mauricio-diaz/
+
+User-agent: ChatGPT-User
+Allow: /mauricio-diaz/
+
+User-agent: Claude-SearchBot
+Allow: /mauricio-diaz/
+
+User-agent: Claude-User
+Allow: /mauricio-diaz/
+
+User-agent: PerplexityBot
+Allow: /mauricio-diaz/
+
+User-agent: Perplexity-User
+Allow: /mauricio-diaz/
+
+User-agent: GPTBot
+Disallow: /mauricio-diaz/
+
+User-agent: ClaudeBot
+Disallow: /mauricio-diaz/
+
+User-agent: Google-Extended
+Disallow: /mauricio-diaz/
+
+User-agent: CCBot
+Disallow: /mauricio-diaz/
+
+User-agent: Applebot-Extended
+Disallow: /mauricio-diaz/
+
+User-agent: Bytespider
+Disallow: /mauricio-diaz/
+
+User-agent: anthropic-ai
+Disallow: /mauricio-diaz/
+
+User-agent: FacebookBot
+Disallow: /mauricio-diaz/
+
+User-agent: Meta-ExternalAgent
+Disallow: /mauricio-diaz/
+
+User-agent: cohere-ai
+Disallow: /mauricio-diaz/
+
+User-agent: Diffbot
+Disallow: /mauricio-diaz/
+
+User-agent: *
+Allow: /mauricio-diaz/
+
+Sitemap: https://cotitohn.github.io/mauricio-diaz/sitemap-index.xml
