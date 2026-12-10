@@ -2,71 +2,91 @@
 # Este archivo va en la raíz del host (repo cotitohn/cotitohn.github.io).
 # Los buscadores no leen https://cotitohn.github.io/mauricio-diaz/robots.txt.
 #
-# Las reglas están acotadas a /mauricio-diaz/ para no imponer
-# una política nueva al resto del host. Si el entrenamiento debe
-# bloquearse en todo cotitohn.github.io, cambia cada Disallow a /.
+# Reglas acotadas a /mauricio-diaz/ y /mauricio-diaz-v3/ (canónica desde 2026-12-10).
+# La v1 sigue publicada con noindex; los buscadores deben poder rastrearla para verlo.
+# Si el entrenamiento debe bloquearse en todo cotitohn.github.io, cambia cada Disallow a /.
 #
-# Búsqueda y asistentes que citan: permitidos en esta web.
-# Entrenamiento: bloqueado en esta web.
+# Búsqueda y asistentes que citan: permitidos en estas rutas.
+# Entrenamiento: bloqueado en estas rutas.
 
 User-agent: Googlebot
 Allow: /mauricio-diaz/
+Allow: /mauricio-diaz-v3/
 
 User-agent: Bingbot
 Allow: /mauricio-diaz/
+Allow: /mauricio-diaz-v3/
 
 User-agent: OAI-SearchBot
 Allow: /mauricio-diaz/
+Allow: /mauricio-diaz-v3/
 
 User-agent: ChatGPT-User
 Allow: /mauricio-diaz/
+Allow: /mauricio-diaz-v3/
 
 User-agent: Claude-SearchBot
 Allow: /mauricio-diaz/
+Allow: /mauricio-diaz-v3/
 
 User-agent: Claude-User
 Allow: /mauricio-diaz/
+Allow: /mauricio-diaz-v3/
 
 User-agent: PerplexityBot
 Allow: /mauricio-diaz/
+Allow: /mauricio-diaz-v3/
 
 User-agent: Perplexity-User
 Allow: /mauricio-diaz/
+Allow: /mauricio-diaz-v3/
 
 User-agent: GPTBot
 Disallow: /mauricio-diaz/
+Disallow: /mauricio-diaz-v3/
 
 User-agent: ClaudeBot
 Disallow: /mauricio-diaz/
+Disallow: /mauricio-diaz-v3/
 
 User-agent: Google-Extended
 Disallow: /mauricio-diaz/
+Disallow: /mauricio-diaz-v3/
 
 User-agent: CCBot
 Disallow: /mauricio-diaz/
+Disallow: /mauricio-diaz-v3/
 
 User-agent: Applebot-Extended
 Disallow: /mauricio-diaz/
+Disallow: /mauricio-diaz-v3/
 
 User-agent: Bytespider
 Disallow: /mauricio-diaz/
+Disallow: /mauricio-diaz-v3/
 
 User-agent: anthropic-ai
 Disallow: /mauricio-diaz/
+Disallow: /mauricio-diaz-v3/
 
 User-agent: FacebookBot
 Disallow: /mauricio-diaz/
+Disallow: /mauricio-diaz-v3/
 
 User-agent: Meta-ExternalAgent
 Disallow: /mauricio-diaz/
+Disallow: /mauricio-diaz-v3/
 
 User-agent: cohere-ai
 Disallow: /mauricio-diaz/
+Disallow: /mauricio-diaz-v3/
 
 User-agent: Diffbot
 Disallow: /mauricio-diaz/
+Disallow: /mauricio-diaz-v3/
 
 User-agent: *
 Allow: /mauricio-diaz/
+Allow: /mauricio-diaz-v3/
 
-Sitemap: https://cotitohn.github.io/mauricio-diaz/sitemap-index.xml
+Sitemap: https://cotitohn.github.io/mauricio-diaz-v3/sitemap-index.xml
